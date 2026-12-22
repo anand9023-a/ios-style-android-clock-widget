@@ -50,7 +50,7 @@ abstract class BaseClockWidgetProvider : AppWidgetProvider() {
             alarmManager.setInexactRepeating(
                 AlarmManager.ELAPSED_REALTIME,
                 SystemClock.elapsedRealtime(),
-                AlarmManager.INTERVAL_MINUTE,
+                60000L,
                 pendingIntent
             )
         }
