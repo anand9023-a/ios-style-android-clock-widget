@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">iOS Clock Widget</string>
+    <string name="widget_large_digital_label">Large Digital Clock</string>
+    <string name="widget_minimal_digital_label">Minimal Digital Clock</string>
+    <string name="widget_analog_label">Analog Clock</string>
+    <string name="widget_date_weekday_label">Clock with Date</string>
+    <string name="widget_mono_label">Minimal Mono Clock</string>
+    <string name="main_activity_title">iOS Clock Widget</string>
+    <string name="main_activity_instructions">Long-press your Android home screen, tap Widgets, find "iOS Clock Widget", then drag any of the 5 clock designs onto your home screen.</string>
+</resources>
