@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_analog_calendar_label">StandBy Analog + Calendar</string>
+    <string name="widget_glass_digital_label">Glass Digital &amp; Week</string>
+</resources>
